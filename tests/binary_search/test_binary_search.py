@@ -21,3 +21,7 @@ def test_binary_search_returns_minus_one_when_missing() -> None:
 
 def test_binary_search_handles_single_item() -> None:
     assert solution.search([5], 5) == 0
+
+
+def test_binary_search_handles_empty_list() -> None:
+    assert solution.search([], 1) == -1

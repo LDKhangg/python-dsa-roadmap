@@ -125,9 +125,11 @@ Every completed problem should have:
 
 The starting set is three Easy problems, one in each of the first practiced patterns:
 
-- [x] [0001. Two Sum](03-arrays-hashing/0001-two-sum/README.md)
-- [x] [0125. Valid Palindrome](04-two-pointers/0125-valid-palindrome/README.md)
-- [x] [0704. Binary Search](07-binary-search/0704-binary-search/README.md)
+| Status | Problem | Path |
+| --- | --- | --- |
+| [x] | [0001. Two Sum](03-arrays-hashing/0001-two-sum/README.md) | `03-arrays-hashing/0001-two-sum/README.md` |
+| [x] | [0125. Valid Palindrome](04-two-pointers/0125-valid-palindrome/README.md) | `04-two-pointers/0125-valid-palindrome/README.md` |
+| [x] | [0704. Binary Search](07-binary-search/0704-binary-search/README.md) | `07-binary-search/0704-binary-search/README.md` |
 
 ## Resources
 

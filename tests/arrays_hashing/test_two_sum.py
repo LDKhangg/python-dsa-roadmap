@@ -17,3 +17,7 @@ def test_two_sum_finds_pair() -> None:
 
 def test_two_sum_handles_duplicate_values() -> None:
     assert solution.twoSum([3, 3], 6) == [0, 1]
+
+
+def test_two_sum_handles_negative_numbers() -> None:
+    assert solution.twoSum([-3, 4, 3, 90], 0) == [0, 2]
