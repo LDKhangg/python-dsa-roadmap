@@ -1,5 +1,9 @@
 # Python DSA Roadmap
 
+[![CI](https://github.com/LDKhangg/python-dsa-roadmap/actions/workflows/ci.yml/badge.svg)](https://github.com/LDKhangg/python-dsa-roadmap/actions/workflows/ci.yml)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB.svg?logo=python&logoColor=white)](https://docs.python.org/3/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Learn the Python that matters for coding interviews, then practice data structures
 and algorithms pattern by pattern.
 
@@ -130,6 +134,11 @@ The starting set is three Easy problems, one in each of the first practiced patt
 | [x] | [0001. Two Sum](03-arrays-hashing/0001-two-sum/README.md) | `03-arrays-hashing/0001-two-sum/README.md` |
 | [x] | [0125. Valid Palindrome](04-two-pointers/0125-valid-palindrome/README.md) | `04-two-pointers/0125-valid-palindrome/README.md` |
 | [x] | [0704. Binary Search](07-binary-search/0704-binary-search/README.md) | `07-binary-search/0704-binary-search/README.md` |
+
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the
+problem format, development setup, and quality checklist.
 
 ## Resources
 
